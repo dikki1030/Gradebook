@@ -1,0 +1,8 @@
+.env*
+.dev.vars*
+*.xlsx
+*.csv
+*.pem
+*.key
+*.sqlite*
+.wrangler/
